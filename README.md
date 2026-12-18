@@ -1,7 +1,5 @@
 # FPGA Projectile Velocity Meter
 
-**[Launch live demo ↗](https://ravishankarjha1.github.io/FPGA-Projectile-Velocity-Meter/)** — Change the interval between gates and inspect the UART frame.
-
 A dual-gate velocity meter for Shrike Lite. The FPGA measures the interval between two active-low sensor transitions. The RP2040 checks the received packet and calculates average speed over the 2 cm gate spacing.
 
 ![The two-gate velocity meter during a bench test](docs/images/velocity-meter.jpg)
