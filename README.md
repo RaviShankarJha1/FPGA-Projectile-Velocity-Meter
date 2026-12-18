@@ -2,6 +2,8 @@
 
 A dual-gate velocity meter for Shrike Lite. The FPGA measures the interval between two active-low sensor transitions. The RP2040 checks the received packet and calculates average speed over the 2 cm gate spacing.
 
+![The two-gate velocity meter during a bench test](docs/images/velocity-meter.jpg)
+
 ```mermaid
 flowchart LR
     A[Start gate] --> S[Input synchronizers]
